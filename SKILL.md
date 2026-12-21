@@ -1,4 +1,4 @@
-i# My Skills
+# My Skills
 - Linux basics
 - Git
 - Apache + PHP
